@@ -72,7 +72,7 @@ c.metric("Median time, recovered falls only", "None yet" if np.isnan(median) els
 fig = go.Figure(go.Scatter(x=drawdown.index, y=drawdown, line=dict(color=BLUE, width=1.5),
                            hovertemplate="%{x|%d %b %Y}<br>%{y:.0%} from peak<extra></extra>"))
 fig.add_hline(y=-config.DRAWDOWN_THRESHOLD, line=dict(color=GREY, dash="dot"))
-fig.update_yaxes(tickformat=".0%", range=[min(drawdown.min(), -config.DRAWDOWN_THRESHOLD) * 1.05, 0.10])
+fig.update_yaxes(tickformat=".0%")
 st.subheader("Fall from the previous peak")
 st.plotly_chart(style(fig), width="stretch")
 st.caption(f"An episode starts when the line first crosses the dotted {config.DRAWDOWN_THRESHOLD:.0%} mark "
