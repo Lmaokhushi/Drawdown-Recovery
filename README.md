@@ -4,6 +4,8 @@ When an Indian bank stock falls 20% from its peak, how long does it take to get 
 This project answers with **survival analysis**, which also learns from falls that have
 not recovered yet instead of throwing them away.
 
+**See the results:** the live dashboard is at https://drawdown-recovery.streamlit.app
+
 ## Run it
 
 Python 3.11 or newer. In a terminal, inside this folder:
