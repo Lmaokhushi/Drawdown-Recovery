@@ -1,0 +1,9 @@
+pandas>=2.2
+numpy>=1.26
+yfinance>=0.2.60
+scikit-learn>=1.4
+lifelines>=0.30
+xgboost>=2.0
+plotly>=5.20
+streamlit>=1.50
+pytest>=8.0

@@ -1,0 +1,28 @@
+ticker,name,is_psu
+HDFCBANK.NS,HDFC Bank,0
+ICICIBANK.NS,ICICI Bank,0
+KOTAKBANK.NS,Kotak Mahindra Bank,0
+AXISBANK.NS,Axis Bank,0
+INDUSINDBK.NS,IndusInd Bank,0
+YESBANK.NS,Yes Bank,0
+FEDERALBNK.NS,Federal Bank,0
+IDFCFIRSTB.NS,IDFC First Bank,0
+BANDHANBNK.NS,Bandhan Bank,0
+RBLBANK.NS,RBL Bank,0
+AUBANK.NS,AU Small Finance Bank,0
+CUB.NS,City Union Bank,0
+KARURVYSYA.NS,Karur Vysya Bank,0
+SOUTHBANK.NS,South Indian Bank,0
+DCBBANK.NS,DCB Bank,0
+KTKBANK.NS,Karnataka Bank,0
+SBIN.NS,State Bank of India,1
+PNB.NS,Punjab National Bank,1
+BANKBARODA.NS,Bank of Baroda,1
+CANBK.NS,Canara Bank,1
+UNIONBANK.NS,Union Bank of India,1
+BANKINDIA.NS,Bank of India,1
+INDIANB.NS,Indian Bank,1
+CENTRALBK.NS,Central Bank of India,1
+IOB.NS,Indian Overseas Bank,1
+UCOBANK.NS,UCO Bank,1
+MAHABANK.NS,Bank of Maharashtra,1
